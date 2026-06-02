@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry & Dry Cleaning Service in Karachi | WashLab</title>
+    <meta name="description"
+        content="WashLab provides premium laundry, dry cleaning, wash & fold, curtain cleaning, and free pickup & delivery services across Karachi.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "WashLab",
+  "image": "https://yourdomain.com/logo.png",
+  "url": "https://yourdomain.com",
+  "email": "hello@washlab.com",
+  "description": "Premium laundry and dry cleaning service in Karachi offering wash & fold, dry cleaning, curtain cleaning, duvet cleaning, and free pickup & delivery across Karachi.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "areaServed": [
+    "DHA Karachi",
+    "Clifton Karachi",
+    "PECHS Karachi",
+    "Gulshan-e-Iqbal Karachi",
+    "Bahria Town Karachi",
+    "Gulistan-e-Jauhar",
+    "North Nazimabad",
+    "Bahadurabad",
+    "Scheme 33",
+    "Federal B Area"
+  ],
+  "openingHours": "Mo-Sa 09:00-20:00",
+  "priceRange": "Rs. 1500 - Rs. 4500",
+  "sameAs": []
+}
+</script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['"Space Grotesk"', 'sans-serif']
+                    },
+                    colors: {
+                        nitro: '#0ea5e9',
+                        dark: '#020617',
+                        card: '#0f172a'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #020617;
+            color: #f8fafc;
+        }
+
+        .mesh-gradient {
+            background-image:
+                radial-gradient(at 0% 0%, hsla(203, 92%, 19%, 1) 0, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(202, 80%, 14%, 1) 0, transparent 50%);
+        }
+
+        .glass-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .mobile-menu-overlay {
+            background: rgba(2, 6, 23, 0.95);
+            backdrop-filter: blur(20px);
+        }
+
+        .text-glow {
+            text-shadow: 0 0 30px rgba(14, 165, 233, 0.5);
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #0ea5e9;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body class="mesh-gradient custom-scrollbar min-h-screen selection:bg-nitro selection:text-white overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 py-4 md:py-6 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass-card rounded-2xl px-6 py-4">
+            <a href="#" class="flex items-center gap-2 md:gap-3">
+                <div class="w-8 h-8 md:w-10 md:h-10 bg-nitro rounded-xl flex items-center justify-center text-white">
+                    <i class="fa-solid fa-layer-group text-sm md:text-base"></i>
+                </div>
+                <span class="text-xl md:text-2xl font-heading font-bold tracking-tighter">WashLab<span
+                        class="text-nitro">.</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-10 text-xs font-bold uppercase tracking-[0.2em] text-slate-400">
+                <a href="#about" class="hover:text-nitro transition">About Us</a>
+                <a href="#services" class="hover:text-nitro transition">Services</a>
+                <a href="#pricing" class="hover:text-nitro transition">Pricing</a>
+                <a href="#book"
+                    class="px-6 py-3 bg-white text-dark rounded-lg hover:bg-nitro hover:text-white transition">Book
+                    Pickup</a>
+            </div>
+
+            <button onclick="toggleMobileMenu()" class="lg:hidden text-white text-2xl">
+                <i class="fa-solid fa-bars-staggered" id="menuIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobileMenu"
+        class="fixed inset-0 z-[49] translate-x-full transition-transform duration-500 flex flex-col justify-center items-center gap-8 mobile-menu-overlay">
+        <a href="#about" onclick="toggleMobileMenu()" class="text-2xl font-heading font-bold">About Us</a>
+        <a href="#services" onclick="toggleMobileMenu()" class="text-2xl font-heading font-bold">Services</a>
+        <a href="#pricing" onclick="toggleMobileMenu()" class="text-2xl font-heading font-bold">Pricing</a>
+        <a href="#book" onclick="toggleMobileMenu()" class="px-8 py-4 bg-nitro text-white rounded-xl font-bold">Book
+            Pickup</a>
+    </div>
+
+    <section class="relative pt-32 md:pt-48 pb-20 md:pb-32 px-6 md:px-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 md:gap-20 items-center">
+            <div data-aos="fade-up" class="text-center lg:text-left">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-nitro/10 border border-nitro/20 text-nitro text-[10px] font-bold uppercase tracking-widest mb-6 md:mb-8">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-nitro opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-nitro"></span>
+                    </span>
+                    Laundry & Dry Cleaning Service in Karachi
+                </div>
+                <h1
+                    class="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-heading font-bold leading-tight mb-6 md:mb-8">
+                    Premium Laundry & Dry Cleaning<br>
+                    <span class="text-nitro italic font-medium"> Service in Karachi</span>
+                </h1>
+                <p class="text-slate-400 text-base md:text-lg max-w-md mx-auto lg:mx-0 leading-relaxed mb-8 md:mb-12">
+                    Professional laundry and dry cleaning service in Karachi with free pickup and delivery. We
+                    specialize in wash & fold, dry cleaning, curtain cleaning, duvet cleaning, and premium garment care
+                    for households across DHA, Clifton, PECHS, Gulshan-e-Iqbal, and Bahria Town.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-6">
+                    <a href="#book"
+                        class="w-full sm:w-auto px-10 py-5 bg-nitro text-white font-bold rounded-xl text-center shadow-[0_0_30px_rgba(14,165,233,0.3)]">Book
+                        Pickup</a>
+                    <div class="hidden sm:block h-12 w-[1px] bg-slate-800"></div>
+                    <div class="text-xs font-bold uppercase tracking-widest text-slate-500">Trusted by 5,000+ <br
+                            class="hidden sm:block"> Karachi households.</div>
+                </div>
+            </div>
+            <div class="relative mt-12 lg:mt-0" data-aos="zoom-out">
+                <div class="absolute inset-0 bg-nitro/20 blur-[80px] md:blur-[120px] rounded-full"></div>
+                <img src="https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1000&q=80"
+                    class="relative z-10 w-full h-[300px] md:h-[500px] lg:h-[600px] object-cover rounded-[2rem] md:rounded-[3rem] border border-white/10 shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 md:py-32 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-10 md:gap-12">
+                <div class="lg:col-span-4" data-aos="fade-up">
+                    <h2 class="text-xs font-bold text-nitro uppercase tracking-[0.3em] mb-4 md:mb-6">About WashLab</h2>
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold leading-tight">Premium Laundry & Dry Cleaning
+                        Experts in Karachi Since 2020</h3>
+                    <p class="mt-6 md:mt-8 text-slate-400 leading-relaxed">
+                        WashLab provides professional laundry, dry cleaning, wash & fold, curtain cleaning, and
+                        household textile care services in Karachi. Using eco-friendly detergents and advanced Italian
+                        machinery, we help extend garment life while delivering exceptional cleaning results.
+                    </p>
+                </div>
+                <div class="lg:col-span-8 grid md:grid-cols-2 gap-4 md:gap-6">
+                    <div class="glass-card p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem]" data-aos="fade-up"
+                        data-aos-delay="100">
+                        <div class="text-nitro text-3xl mb-4 md:mb-6"><i class="fa-solid fa-microscope"></i></div>
+                        <h4 class="text-xl font-bold mb-4">Precision Analysis</h4>
+                        <p class="text-sm text-slate-500">Every garment undergoes a pH and stain analysis before
+                            treatment.</p>
+                    </div>
+                    <div class="glass-card p-8 md:p-10 rounded-[2rem] md:rounded-[2.5rem]" data-aos="fade-up"
+                        data-aos-delay="200">
+                        <div class="text-nitro text-3xl mb-4 md:mb-6"><i class="fa-solid fa-leaf"></i></div>
+                        <h4 class="text-xl font-bold mb-4">Organic Chemistry</h4>
+                        <p class="text-sm text-slate-500">We use non-toxic, biodegradable detergents that protect skin
+                            and fabric.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 md:py-32 bg-dark/50">
+        <div class="max-w-7xl mx-auto px-6 md:px-8">
+            <div class="text-center mb-12 md:mb-20">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">
+                    Signature Services
+                </h2>
+                <p class="text-slate-500">
+                    Laundry pickup and delivery service in Karachi for homes, offices, and families with doorstep
+                    convenience.
+                </p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div
+                    class="group p-1 bg-gradient-to-br from-white/10 to-transparent rounded-[2rem] md:rounded-[2.5rem]">
+                    <div class="bg-dark p-8 md:p-12 rounded-[1.9rem] md:rounded-[2.4rem] h-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 italic">01. Wash & Fold</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-8">Our wash and fold service in Karachi is
+                            ideal for daily clothing including shirts, trousers, jeans, uniforms, and casual wear. Every
+                            load is processed separately to maintain hygiene and fabric quality.</p>
+                        <ul class="text-[10px] uppercase font-black tracking-widest text-nitro space-y-2">
+                            <li>Individual Loading</li>
+                            <li>Scent Customization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group p-1 bg-gradient-to-br from-nitro/50 to-transparent rounded-[2rem] md:rounded-[2.5rem]">
+                    <div class="bg-card p-8 md:p-12 rounded-[1.9rem] md:rounded-[2.4rem] h-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 italic">02. Dry Cleaning</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-8">Professional dry cleaning for suits,
+                            dresses, silk garments, designer wear, formal clothing, and delicate fabrics using advanced
+                            fabric-safe cleaning technology.</p>
+                        <ul class="text-[10px] uppercase font-black tracking-widest text-white space-y-2">
+                            <li>Hand-Finished Ironing</li>
+                            <li>Silk Specialists</li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="group p-1 bg-gradient-to-br from-white/10 to-transparent rounded-[2rem] md:rounded-[2.5rem] sm:col-span-2 lg:col-span-1">
+                    <div class="bg-dark p-8 md:p-12 rounded-[1.9rem] md:rounded-[2.4rem] h-full">
+                        <h3 class="text-xl md:text-2xl font-bold mb-6 italic">03. Household</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-8">Deep cleaning and sanitization services
+                            for curtains, comforters, duvets, blankets, sofa covers, and household textiles across
+                            Karachi.</p>
+                        <ul class="text-[10px] uppercase font-black tracking-widest text-nitro space-y-2">
+                            <li>Deep Extraction</li>
+                            <li>Eco-Sanitized</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 md:py-32 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-12 md:mb-20">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">
+                    Monthly Plans
+                </h2>
+                <p class="text-slate-500">
+                    Laundry subscription plans in Karachi with free pickup and delivery.
+                </p>
+            </div>
+
+            <div style="padding-left: 10px; font-style: italic; margin-bottom: 20px;">
+                <h1>Every package includes wash, iron, and fold service.*</h1>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 items-stretch">
+                <div class="p-8 md:p-12 glass-card rounded-[2rem] md:rounded-[3rem]" data-aos="fade-up">
+                    <h4 class="text-xs font-bold text-slate-500 uppercase mb-4 tracking-widest">Silver Pass</h4>
+                    <p class="text-3xl md:text-4xl font-heading font-bold mb-8">Rs. 1500<span
+                            class="text-xs font-normal">/mo</span></p>
+                    <ul class="space-y-4 mb-10 text-sm text-slate-400">
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> 70 Clothes / mo</li>
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> Weekly limit: 20 clothes</li>
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> Free Pickup and Delivery</li>
+                    </ul>
+                    <a href="#book"
+                        class="block text-center py-4 border border-white/10 rounded-xl hover:bg-white hover:text-dark transition">SUBSCRIBE</a>
+                </div>
+                <div class="p-8 md:p-12 bg-white text-dark rounded-[2rem] md:rounded-[3rem] shadow-2xl relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="absolute top-6 right-6 bg-nitro text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                        MOST POPULAR</div>
+                    <h4 class="text-xs font-bold text-slate-400 uppercase mb-4 tracking-widest">Gold Pass</h4>
+                    <p class="text-3xl md:text-4xl lg:text-5xl font-heading font-bold mb-8">Rs. 2500<span
+                            class="text-xs font-normal">/mo</span></p>
+                    <ul class="space-y-4 mb-10 text-sm font-semibold">
+                        <li><i class="fa-solid fa-bolt text-nitro mr-3"></i> 150 Clothes / mo</li>
+                        <li><i class="fa-solid fa-bolt text-nitro mr-3"></i> Weekly limit: 40 clothes</li>
+                        <li><i class="fa-solid fa-bolt text-nitro mr-3"></i> Priority Processing</li>
+                    </ul>
+                    <a href="#book"
+                        class="block text-center py-4 bg-dark text-white rounded-xl hover:bg-nitro transition">SUBSCRIBE</a>
+                </div>
+                <div class="p-8 md:p-12 glass-card rounded-[2rem] md:rounded-[3rem] md:col-span-2 lg:col-span-1"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="text-xs font-bold text-slate-500 uppercase mb-4 tracking-widest">Premium Pass</h4>
+                    <p class="text-3xl md:text-4xl font-heading font-bold mb-8">Rs. 4500<span
+                            class="text-xs font-normal">/mo</span></p>
+                    <ul class="space-y-4 mb-10 text-sm text-slate-400">
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> 400 Clothes / mo</li>
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> Weekly limit: 100 clothes</li>
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> Express processing</li>
+                        <li><i class="fa-solid fa-check text-nitro mr-3"></i> Dedicated customer support</li>
+                    </ul>
+                    <a href="#book"
+                        class="block text-center py-4 border border-white/10 rounded-xl hover:bg-white hover:text-dark transition">SUBSCRIBE</a>
+                </div>
+            </div>
+
+            <div style="padding-left: 10px; font-style: italic;margin-top:20px">
+                <h1>Each garment is counted as one clothing item. Household items are charged separately.</h1>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 md:py-32 bg-dark/50">
+        <div class="max-w-5xl mx-auto px-6 md:px-8">
+            <div class="text-center mb-12 md:mb-20">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-slate-500">
+                    Everything you need to know about our laundry and dry cleaning services in Karachi.
+                </p>
+            </div>
+
+            <div class="space-y-6">
+
+                <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up">
+                    <h3 class="text-xl font-bold mb-4 text-white">
+                        Do you offer free pickup and delivery in Karachi?
+                    </h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Yes, WashLab offers free laundry pickup and delivery across Karachi.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-4 text-white">
+                        Which areas do you serve?
+                    </h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        DHA, Clifton, PECHS, Gulshan-e-Iqbal, Bahria Town, Gulistan-e-Jauhar,
+                        North Nazimabad, Bahadurabad, Scheme 33, Federal B Area, and surrounding areas.
+                    </p>
+                </div>
+
+                <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-4 text-white">
+                        When will I receive my order?
+                    </h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Garments picked up on Friday are carefully processed and returned on Monday to ensure the
+                        highest cleaning and quality standards.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="book" class="py-20 md:py-32 px-4 md:px-8"
+        style="display: flex; flex-direction: column; align-items: center;">
+        <div class="max-w-5xl mx-auto text-center mb-10 md:mb-16">
+            <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4">Book Your Pickup</h2>
+            <p class="text-slate-500">Schedule a pickup anywhere in Karachi.</p>
+        </div>
+        <div class="bg-white rounded-[2rem] md:rounded-[3.5rem] overflow-hidden p-1 md:p-2 shadow-2xl"
+            style="width: 50%;">
+            <iframe src="https://form.finalform.so/forms/HYyUdqfJ" class="w-full h-[600px] md:h-[800px]"
+                frameborder="0"></iframe>
+        </div>
+    </section>
+
+    <footer class="py-16 md:py-24 px-6 md:px-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-16 mb-16 md:mb-20">
+                <div class="sm:col-span-2">
+                    <a href="#" class="text-2xl md:text-3xl font-heading font-bold mb-6 block">WashLab<span
+                            class="text-nitro">.</span></a>
+                    <p class="text-slate-500 max-w-sm mb-8 leading-relaxed">Premium laundry, dry cleaning, wash & fold,
+                        and household textile care services in Karachi since 2020.</p>
+                    <div class="flex gap-6 text-xl">
+                        <a href="#" class="text-slate-500 hover:text-nitro"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-slate-500 hover:text-nitro"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-black uppercase tracking-widest text-white mb-6">Areas We Serve in
+                        Karachi</h5>
+                    <ul class="text-slate-500 text-sm space-y-3 font-bold">
+                        <li>DHA & Clifton</li>
+                        <li>KDA & PECHS</li>
+                        <li>Gulshan-e-Iqbal</li>
+                        <li>Bahria Town</li>
+                        <li>Gulistan-e-Jauhar</li>
+                        <li>North Nazimabad</li>
+                        <li>Bahadurabad</li>
+                        <li>Scheme 33</li>
+                        <li>Federal B Area</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-[10px] font-black uppercase tracking-widest text-white mb-6">Operations</h5>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        Monday — Saturday<br>
+                        09:00 — 20:00<br>
+                        hello@washlab.com
+                    </p>
+                </div>
+            </div>
+            <div class="pt-8 md:pt-12 border-t border-white/5 text-center md:flex md:justify-between md:text-left">
+                <p class="text-[10px] font-bold text-slate-600 uppercase tracking-widest">&copy; 2025 WashLab Karachi.
+                </p>
+                <div
+                    class="mt-4 md:mt-0 flex justify-center md:justify-end gap-6 text-[10px] font-bold text-slate-600 uppercase tracking-widest">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true, offset: 50 });
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            const isMenuOpen = menu.classList.contains('translate-x-0');
+
+            if (isMenuOpen) {
+                menu.classList.replace('translate-x-0', 'translate-x-full');
+                icon.classList.replace('fa-xmark', 'fa-bars-staggered');
+            } else {
+                menu.classList.replace('translate-x-full', 'translate-x-0');
+                icon.classList.replace('fa-bars-staggered', 'fa-xmark');
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you offer free pickup and delivery in Karachi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, WashLab offers free laundry pickup and delivery across Karachi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve DHA, Clifton, PECHS, Gulshan-e-Iqbal, Bahria Town, Gulistan-e-Jauhar, North Nazimabad, Bahadurabad, Scheme 33, Federal B Area, and surrounding areas in Karachi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When will I receive my order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Garments picked up on Friday are delivered on Monday. Other delivery times may vary depending on service type."
+      }
+    }
+  ]
+}
+</script>
+</body>
+
+</html>
